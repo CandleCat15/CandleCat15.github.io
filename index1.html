@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>Mathematically Helpful</title>
+        <style>
+            body {
+                color:whitesmoke;
+                font-family: 'Courier New', Courier, monospace;
+                font-size: large;
+                background-color: black;
+            }
+            #threedgraph1 {
+                position:relative;
+                top: -94px;
+            }
+            #point {
+                position:relative;
+                right:486px;
+            }
+        </style>
+    </head>
+    <body>
+        <h1>Mathematically Helpful</h1>
+        <p>The purpose of this website is to help people understand concepts in mathematics that help solve problems faster and easier</p>
+        <br>
+        <h2>3 Variable Systems</h2>
+        <p>Let us beggin by showing an easier way to find a solution for a 3 variable system of equations. Typically, one would use algreba to isolate a 
+            single variable and solve it for a constant. Instead what we will do is use matricies. First, create a square, 3x3 matrix called A with column 1 being 
+            the x coefficients, column 2 being the y coefficients, and column 3 being the z coefficients. Note that your equations must be in a linear 
+            standard form and that you will need at least 3 equations. If you have more than 3 equations, pick 3 to use, lower coefficients will be easier 
+            to use with this strategy. Next make a 1x3 matrix of the constants which should be on the other side of the equations, e.g. bx+cy+dz=e. We will also allow the determinant of
+             A to be equal to a.
+        </p>
+        <img src="Images/3vs1.png" alt="image of example in desmos with equations 10x+5y+8z=6, 8x+12y+4z=10" height="320"><img src="Images/3vs2.png" alt="image of example matricies">
+        <p>Next, we will find the x, y, and z values. To do this, simply insert our third 1x3 matrix into the place of a column of matrix A, column 1 for x, 2 for y and 3 for z. Next, get
+             get the determinants for these new matricies we shall call B, C, and D. det(B)/a will be your x value, det(C)/a your y value and det(D)/a your z value.
+        </p>
+        <img src="Images/3vs3.png" alt="image of Matricies and determinants">
+        <img id="threedgraph1" src="Images/3vsp.png" width="475" alt="image of things">
+        <img id="point" src="Images/3vs4.png" alt="ordered triple (b,c,d)", width="475">
+        <h3>An easy way to find determinants</h3>
+        <p>To find the determinant, of your matricies, simply append the first two colomns to the end of the matrix, then multiply all the numbers diagnally. Any numbers multiplied by a 
+            line going from top right to bottom left must be multiplied by -1. Then find the sum of all your products.
+        </p>
+        <img src="Images/deting.png" width="1500">
+    </body>
+</html>
